@@ -33,17 +33,12 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 
 ### 🌐 Web Technologies
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 
 
@@ -66,18 +61,15 @@
 
 ## 🚀 Featured Projects
 
-📌 Weather_Dashboard :
-A web dashboard that shows weather information.
-- Front-end project for displaying weather data.
-- Probably pulls data from a weather API for real-time conditions.
-- Great for practicing API integration with HTML/JS/CSS
+📌 **CarValue AI** — Used-car valuation and buyer decision platform.
+- Built a multi-page application for vehicle price predictions, side-by-side comparisons, alternatives, analytics, depreciation forecasts, and buyer negotiation guidance.
+- Prepared a dataset of 6,095 used-car records across 38 brands, more than 1,800 models, and 11 Indian locations.
+- Evaluated five regression algorithms and configured Gradient Boosting as the active model; exposed prediction, comparison, recommendation, catalog, and analytics features through a Flask API.
 
-📌 CNN_Classification :
-A machine-learning project for image classification using Convolutional Neural Networks (CNNs).
-- Implements deep learning-based image recognition.
-- Useful for learning neural networks and computer vision workflows.
-- Likely written in Python with popular ML libraries (e.g., TensorFlow / Py
-
+📌 **ClinicFlow** — Hospital appointment administration MVP for a single-doctor clinic.
+- Built appointment search and filters, a booking request queue, patient profiles and visit history, schedule management, and clinical record entry.
+- Implemented automatic 30-minute appointment slots and transaction locking for booking logic, plus appointment history reports and Django admin backup management.
+- Added a WhatsApp Cloud API webhook and confirmation-sender scaffold; live activation requires Meta credentials and a public HTTPS webhook.
 ---
 
 ## 📊 GitHub Statistics
@@ -113,3 +105,4 @@ A machine-learning project for image classification using Convolutional Neural N
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
+
